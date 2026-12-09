@@ -1,20 +1,20 @@
 {
-  "name": "pysigma_backend_elasticsearch",
-  "package": "pySigma-backend-elasticsearch",
-  "version": "1.0.0",
-  "title": "مكتبة pysigma_backend_elasticsearch — مكتبة sigma للغة APL للغة APL",
-  "description": "مكتبة sigma للغة APL. كلمات عربية للغة APL تلف حزمة sigma.",
-  "entry": "pysigma_backend_elasticsearch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pySigma-backend-elasticsearch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pysigma_backend_elasticsearch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pysigma_backend_elasticsearch"
+ "name": "pysigma_backend_elasticsearch",
+ "package": "pySigma-backend-elasticsearch",
+ "version": "1.0.0",
+ "title": "مكتبة pysigma_backend_elasticsearch للغة APL",
+ "description": "مكتبة sigma للغة APL. كلمات عربية للغة APL تلف حزمة sigma.",
+ "entry": "pysigma_backend_elasticsearch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pySigma-backend-elasticsearch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pysigma_backend_elasticsearch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pysigma_backend_elasticsearch"
 }
